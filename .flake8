@@ -1,0 +1,7 @@
+# Copyright (C) 2026 Mitsubishi Electric Research Laboratories (MERL)
+# SPDX-License-Identifier: MIT
+
+[flake8]
+max-line-length = 120
+extend-ignore = E203,W503
+exclude = .git,__pycache__,.pytest_cache,.venv,output_test,predictions,validation_reports

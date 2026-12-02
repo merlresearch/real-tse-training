@@ -1,0 +1,12 @@
+# Copyright (C) 2026 Mitsubishi Electric Research Laboratories (MERL)
+# SPDX-License-Identifier: MIT
+
+soundfile
+torch<=2.8.0
+torchaudio<=2.8.0
+tqdm
+PyYAML
+
+# WeSpeaker imports ONNX Runtime without declaring it as a dependency.
+onnxruntime
+wespeaker @ git+https://github.com/wenet-e2e/wespeaker.git

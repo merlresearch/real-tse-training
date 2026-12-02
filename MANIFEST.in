@@ -1,0 +1,6 @@
+# Copyright (C) 2026 Mitsubishi Electric Research Laboratories (MERL)
+# SPDX-License-Identifier: MIT
+
+include requirements.txt requirements-dev.txt
+global-exclude *.pt *.pth *.ckpt
+global-exclude __pycache__ *.py[cod]

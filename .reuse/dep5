@@ -1,0 +1,5 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+
+Files: checkpoints/*.pt
+Copyright: 2026 Mitsubishi Electric Research Laboratories (MERL)
+License: MIT

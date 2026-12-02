@@ -1,0 +1,18 @@
+# Copyright (C) 2026 Mitsubishi Electric Research Laboratories (MERL)
+# SPDX-License-Identifier: MIT
+
+# Runtime settings; pass paths using --checkpoint, --mixtures, --enrollments, and --output-dir.
+# --config optionally overrides this bundled config. Checkpoint weights are external to the package.
+# Fixed model: 16 kHz BSRNN-TSE, ECAPA1024, width 128, 10 blocks.
+# Relative paths resolve against the working directory. No training repository is needed.
+# Inputs are mixed down to mono and resampled; predictions are PCM16 WAVs.
+device: auto     # auto, cpu, cuda, or cuda:0 (etc.).
+num_threads: 1 # Number of threads for CPU operations.
+seed: 42 # Random seed for reproducibility (e.g., dither before speaker embedding extraction).
+overwrite: false # Resume readable, finite, nonempty mono WAVs at 16 kHz.
+
+normalize_input: false # Optionally peak-normalize mixture and enrollment audio when reading.
+normalize_output: false # Optionally peak-normalize predictions before writing PCM16 WAVs.
+
+inference:
+  mode: single # single: one forward pass (native iSTFT length); windowed: overlapping windows.

@@ -1,0 +1,13 @@
+# Copyright (C) 2026 Mitsubishi Electric Research Laboratories (MERL)
+# SPDX-License-Identifier: MIT
+
+black==26.10.1
+isort==9.0.2
+flake8==7.4.1
+flake8-eradicate==1.5.0
+pytest==9.1.1
+pytest-cov==7.1.0
+reuse==6.2.0
+pre-commit==4.7.0
+pre-commit-hooks==6.0.0
+check-json5==2.0.0
